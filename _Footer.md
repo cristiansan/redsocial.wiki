@@ -1,0 +1,1 @@
+![Recibidos](https://github.com/cristiansan/redsocial/blob/master/recibidos.jpeg)
